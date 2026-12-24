@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <Version>2.1.0</Version>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AppHostDotNetSearch>AppRelative;Global</AppHostDotNetSearch>
+    <AppHostRelativeDotNet>../Runtime</AppHostRelativeDotNet>
+  </PropertyGroup>
+
+  <ItemGroup><Compile Include="../ReleaseCheck.cs" Link="ReleaseCheck.cs" /></ItemGroup>
+</Project>
+
+
+
